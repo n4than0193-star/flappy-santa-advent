@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dn5us0mljs5x6"]
+
+[ext_resource type="Script" uid="uid://c60pm51plym2t" path="res://scripts/bird.gd" id="1_kqhkv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3po83"]
+size = Vector2(25, 26)
+
+[node name="Bird" type="CharacterBody2D" unique_id=719840336]
+script = ExtResource("1_kqhkv")
+
+[node name="tempsprite" type="ColorRect" parent="." unique_id=2051926611]
+offset_left = -13.0
+offset_top = -13.0
+offset_right = 13.0
+offset_bottom = 13.0
+
+[node name="hitbox" type="CollisionShape2D" parent="." unique_id=1282256571]
+shape = SubResource("RectangleShape2D_3po83")

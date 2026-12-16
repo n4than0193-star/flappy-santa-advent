@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://btuah1kovpdcs"]
+
+[ext_resource type="Script" uid="uid://1sc8wemutikw" path="res://scripts/ground.gd" id="1_pybca"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ylpw"]
+size = Vector2(1782, 40)
+
+[node name="ground" type="Area2D" unique_id=101230999]
+script = ExtResource("1_pybca")
+
+[node name="tempsprite" type="ColorRect" parent="." unique_id=319350849]
+offset_right = 1780.0
+offset_bottom = 133.0
+
+[node name="hitbox" type="CollisionShape2D" parent="." unique_id=986600890]
+position = Vector2(890, 22)
+shape = SubResource("RectangleShape2D_7ylpw")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
