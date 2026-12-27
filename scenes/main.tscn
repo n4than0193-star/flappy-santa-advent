@@ -7,7 +7,56 @@
 [node name="main" type="Node2D" unique_id=1997456924]
 script = ExtResource("1_sugp2")
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=546460536]
+offset_right = 4991.0
+offset_bottom = 2640.0
+color = Color(0.11428042, 0.16421627, 0.23828125, 1)
+
 [node name="bird" parent="." unique_id=719840336 instance=ExtResource("2_sugp2")]
 
 [node name="ground" parent="." unique_id=101230999 instance=ExtResource("3_jyhfs")]
+z_index = 1
 position = Vector2(0, 237)
+
+[node name="pipe_timer" type="Timer" parent="." unique_id=1649824590]
+wait_time = 1.5
+
+[node name="gui" type="CanvasLayer" parent="." unique_id=765122541]
+
+[node name="score" type="Label" parent="gui" unique_id=1546315314]
+offset_left = 27.0
+offset_top = 25.0
+offset_right = 75.0
+offset_bottom = 48.0
+text = "0 :("
+
+[node name="death screen" type="Node2D" parent="gui" unique_id=345052276]
+visible = false
+position = Vector2(-58, 99)
+
+[node name="main menu" type="Button" parent="gui/death screen" unique_id=1508417235]
+offset_left = 624.0
+offset_top = 276.0
+offset_right = 763.0
+offset_bottom = 300.0
+text = "back to menu"
+
+[node name="restart" type="Button" parent="gui/death screen" unique_id=1348170434]
+offset_left = 431.0
+offset_top = 276.0
+offset_right = 570.0
+offset_bottom = 300.0
+text = "restart"
+
+[node name="you died" type="Label" parent="gui/death screen" unique_id=1264608888]
+offset_left = 547.0
+offset_top = 186.0
+offset_right = 643.0
+offset_bottom = 235.0
+text = "YOU DIED :(
+"
+
+[connection signal="dead" from="ground" to="." method="_on_ground_dead"]
+[connection signal="timeout" from="pipe_timer" to="." method="_on_pipe_timer_timeout"]
+[connection signal="pressed" from="gui/death screen/main menu" to="." method="_on_main_menu_pressed"]
+[connection signal="pressed" from="gui/death screen/restart" to="." method="_on_restart_pressed"]

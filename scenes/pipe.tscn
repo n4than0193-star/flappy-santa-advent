@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://8ofepfhlhg45"]
+
+[ext_resource type="Script" uid="uid://bd564qgoy1x05" path="res://scripts/pipe.gd" id="1_8x3ej"]
+[ext_resource type="Texture2D" uid="uid://k22tgq7pcluh" path="res://art/chimney-top.png" id="2_ejsh2"]
+[ext_resource type="Texture2D" uid="uid://dy6cgxd8ia4f4" path="res://art/chimney-bottom.png" id="3_4ybk5"]
+[ext_resource type="Texture2D" uid="uid://dpn884rjbnpa5" path="res://art/gift1.png" id="4_tdldm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8p0di"]
+size = Vector2(40, 679)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_arpqm"]
+size = Vector2(40, 622)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8x3ej"]
+size = Vector2(40, 40)
+
+[node name="pipe" type="Node2D" unique_id=1425124879]
+script = ExtResource("1_8x3ej")
+
+[node name="upper pipe" type="Area2D" parent="." unique_id=644230711]
+
+[node name="ChimneyTop" type="Sprite2D" parent="upper pipe" unique_id=1557047723]
+position = Vector2(-1.5000062, -330.37503)
+scale = Vector2(2.078125, 12.792969)
+texture = ExtResource("2_ejsh2")
+
+[node name="upper_hitbox" type="CollisionShape2D" parent="upper pipe" unique_id=321368318]
+position = Vector2(0, -400)
+shape = SubResource("RectangleShape2D_8p0di")
+
+[node name="lower pipe" type="Area2D" parent="." unique_id=452582214]
+position = Vector2(0, -400)
+
+[node name="ChimneyBottom" type="Sprite2D" parent="lower pipe" unique_id=771238411]
+position = Vector2(1.000001, 731)
+scale = Vector2(1.625, 11.5625)
+texture = ExtResource("3_4ybk5")
+
+[node name="lower_hitbox" type="CollisionShape2D" parent="lower pipe" unique_id=172535238]
+position = Vector2(0, 800)
+shape = SubResource("RectangleShape2D_arpqm")
+
+[node name="gift" type="Area2D" parent="." unique_id=1293268220]
+
+[node name="Gift1" type="Sprite2D" parent="gift" unique_id=458348514]
+position = Vector2(1, -1.9999995)
+scale = Vector2(0.60546875, 0.60546875)
+texture = ExtResource("4_tdldm")
+
+[node name="giftbox" type="CollisionShape2D" parent="gift" unique_id=400201432]
+shape = SubResource("RectangleShape2D_8x3ej")
+
+[connection signal="body_entered" from="upper pipe" to="." method="_on_upper_pipe_body_entered"]
+[connection signal="body_entered" from="lower pipe" to="." method="_on_lower_pipe_body_entered"]
+[connection signal="body_entered" from="gift" to="." method="_on_gift_body_entered"]
