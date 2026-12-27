@@ -13,6 +13,7 @@ func _ready() -> void:
 	start_game()
 	
 func start_game():
+	$Bird.play("fall")
 	falling = false
 	flying = false
 	position = START_POSITION
@@ -37,5 +38,8 @@ func _physics_process(delta: float) -> void:
 
 func flap():
 	flying = true
+	$Bird.play("fly")
 	falling = false
 	velocity.y = flap_strength
+	await get_tree().create_timer(0.3).timeout
+	$Bird.play("fall")

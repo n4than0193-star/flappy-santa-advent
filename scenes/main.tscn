@@ -12,6 +12,42 @@ offset_right = 4991.0
 offset_bottom = 2640.0
 color = Color(0.11428042, 0.16421627, 0.23828125, 1)
 
+[node name="ColorRect2" type="ColorRect" parent="ColorRect" unique_id=713641667]
+layout_mode = 0
+offset_left = -187.0
+offset_top = 503.0
+offset_right = 482.0
+offset_bottom = 1882.0
+scale = Vector2(0.528263, 0.9662379)
+color = Color(0.11773898, 0.13164787, 0.2392157, 1)
+
+[node name="ColorRect" type="ColorRect" parent="ColorRect" unique_id=1651826117]
+layout_mode = 0
+offset_left = 103.0
+offset_top = 414.0
+offset_right = 787.0
+offset_bottom = 1793.0
+scale = Vector2(0.528263, 0.9662379)
+color = Color(0.11773898, 0.13164787, 0.2392157, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="ColorRect" unique_id=1960505765]
+layout_mode = 0
+offset_left = 450.0
+offset_top = 339.0
+offset_right = 1134.0
+offset_bottom = 1718.0
+scale = Vector2(0.528263, 0.9662379)
+color = Color(0.11773898, 0.13164787, 0.2392157, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="ColorRect" unique_id=1503045065]
+layout_mode = 0
+offset_left = 782.0
+offset_top = 523.0
+offset_right = 1466.0
+offset_bottom = 1902.0
+scale = Vector2(0.528263, 0.9662379)
+color = Color(0.11773898, 0.13164787, 0.2392157, 1)
+
 [node name="bird" parent="." unique_id=719840336 instance=ExtResource("2_sugp2")]
 
 [node name="ground" parent="." unique_id=101230999 instance=ExtResource("3_jyhfs")]

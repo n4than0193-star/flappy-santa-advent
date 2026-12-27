@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcandpty06fq2"
-path="res://.godot/imported/santa_silent2.png-cce1ad81d10a0aeb4776f7f9689ca9b6.ctex"
+uid="uid://vqm0n6juch2b"
+path="res://.godot/imported/cane-top.png-22dc823688c31681f1172329317be1c4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/santa_silent2.png"
-dest_files=["res://.godot/imported/santa_silent2.png-cce1ad81d10a0aeb4776f7f9689ca9b6.ctex"]
+source_file="res://art/cane-top.png"
+dest_files=["res://.godot/imported/cane-top.png-22dc823688c31681f1172329317be1c4.ctex"]
 
 [params]
 

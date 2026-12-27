@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://k22tgq7pcluh"
-path="res://.godot/imported/chimney-top.png-b799efe12c73dde00fffe29b83beafe4.ctex"
+uid="uid://vnh8weu0flnb"
+path="res://.godot/imported/title.png-588380b5314708db3db67e34bfcdd5f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/chimney-top.png"
-dest_files=["res://.godot/imported/chimney-top.png-b799efe12c73dde00fffe29b83beafe4.ctex"]
+source_file="res://art/title.png"
+dest_files=["res://.godot/imported/title.png-588380b5314708db3db67e34bfcdd5f4.ctex"]
 
 [params]
 
